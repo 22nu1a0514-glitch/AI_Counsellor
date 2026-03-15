@@ -1,0 +1,11 @@
+student_interest,marks,preferred_stream,location,recommended_course,recommended_college
+"I like coding and algorithms",85,"Computer Science","Hyderabad","Artificial Intelligence","IIT Hyderabad"
+"I enjoy data analysis and statistics",78,"Data Science","Delhi","Data Science","IIT Delhi"
+"I am interested in security and networks",82,"Cyber Security","Mumbai","Cyber Security","IIT Bombay"
+"I want to build websites",75,"Web Development","Chennai","Web Development","IIT Madras"
+"I like cloud technologies",80,"Cloud Computing","Trichy","Cloud Computing","NIT Trichy"
+"I love AI and machine learning",90,"Artificial Intelligence","Hyderabad","Artificial Intelligence","IIT Hyderabad"
+"I am good at math and programming",88,"Computer Science","Delhi","Data Science","IIT Delhi"
+"I want to protect systems from hackers",85,"Cyber Security","Mumbai","Cyber Security","IIT Bombay"
+"I enjoy frontend and backend development",77,"Web Development","Chennai","Web Development","IIT Madras"
+"I am interested in AWS and DevOps",83,"Cloud Computing","Trichy","Cloud Computing","NIT Trichy"
